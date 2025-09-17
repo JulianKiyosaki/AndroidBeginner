@@ -1,6 +1,8 @@
 <resources>
-    <string name="app_name">Wonderkid FC25</string>
+    <string name="app_name">Amballingham</string>
     <string name="click_me">clickme</string>
-    <string name="nama_detail">detailname</string>
-    <string name="descdetail">detaildesc</string>
+    <string name="nama_detail">Detail Name</string>
+    <string name="descdetail">Detail Desc</string>
+    <string name="company_name">Julian Kiyosaki</string>
+    <string name="app_tagline">Ramaikan lalu hitamkan</string>
 </resources>
